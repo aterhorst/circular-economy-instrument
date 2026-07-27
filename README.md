@@ -1,5 +1,7 @@
 # Circular Economy Classification Instrument
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21613597.svg)](https://doi.org/10.5281/zenodo.21613597)
+
 This repository is the citable reproducibility artifact for a business-model-pattern
 classification instrument used to identify genuinely circular Australian companies from
 business descriptions and website text, via an LLM-assisted classification pipeline. It

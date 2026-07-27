@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this instrument, please cite it as below."
+type: software
+title: "Circular Economy Classification Instrument"
+version: 1.0.1
+date-released: "2026-07-27"
+doi: 10.5281/zenodo.21613597
+url: "https://github.com/aterhorst/circular-economy-instrument"
+repository-code: "https://github.com/aterhorst/circular-economy-instrument"
+license: MIT
+authors:
+  - family-names: Terhorst
+    given-names: Andrew
+    affiliation: CSIRO
+    email: ter053@csiro.au
+abstract: >
+  Classification standard, model prompt, output validation schema, pattern-to-strategy
+  mapping, and aggregate diagnostics for an LLM-assisted business-model-pattern instrument
+  used to identify genuinely circular Australian companies. Firm-level data underlying the
+  associated study was obtained from S&P Capital IQ Pro under licence and is not included.
