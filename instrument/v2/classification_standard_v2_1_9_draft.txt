@@ -1,0 +1,315 @@
+CLASSIFICATION STANDARD
+Version 2.1.9-draft
+Circular business model pattern classification of Australian firms
+
+PURPOSE
+
+This standard assigns each firm to at most one circular business model
+pattern, based on what the firm does as its primary commercial activity.
+There are eight patterns and one non-circular category. Every firm
+receives exactly one primary label. There is no intermediate hierarchy.
+The pattern is the classification.
+
+CONSTRUCT
+
+A circular business model cycles, extends, intensifies, or dematerialises
+resource loops to reduce resource input and waste, emission, and energy
+leakage (Geissdoerfer et al. 2020). The eight patterns operationalise
+this definition at the firm level. Patterns one to six (REPAIR, RESALE,
+RESTORE, RECYCLE, CASCADE, ORGANIC) follow the loop-closing typology of
+Luedeke-Freund, Gold, and Bocken (2019). ACCESS operationalises the
+intensifying strategy, drawn from the product-service system literature
+(Tukker 2004, 2015), a category the loop-closing typology deliberately scopes
+out and that later pattern work adds back (Behnert et al. 2024). DEMAT
+operationalises the dematerialising strategy. Efficiency gains alone
+(narrowing) do not qualify a business model as circular (Geissdoerfer
+et al. 2020), so no pattern covers them.
+
+Each pattern maps deterministically to one of the four strategies for
+analysis: REPAIR maps to extending; RESALE, RESTORE, RECYCLE, CASCADE,
+and ORGANIC map to cycling; ACCESS maps to intensifying; DEMAT maps to
+dematerialising. Reporting keeps two blocks: the six Luedeke-Freund
+patterns, internationally comparable, and ACCESS plus DEMAT as
+strategies outside the loop-closing typology.
+
+PRINCIPLE 1: ACTIVITY, NOT VOCABULARY
+
+Classify what the firm does, not what it calls itself. A scrap-metal
+processor is RECYCLE even if its website never mentions the circular
+economy. A firm that describes itself as "circular" or "sustainable" but
+whose activity fits no pattern below is NONE. Marketing language,
+certifications, and sustainability commitments are not evidence of a
+pattern. Operations are.
+
+PRINCIPLE 2: MATERIALITY
+
+The pattern activity must be a primary commercial activity of the firm:
+a core business the firm earns its living from, prominent in how the firm
+describes its own operations. It is not sufficient that the firm does the
+activity incidentally or as a minor sideline. A retailer with a take-back
+bin is not RESALE. A manufacturer that repairs its own products under
+warranty is not REPAIR. A winery with a composting operation for its own
+waste is not ORGANIC. If the firm has several substantial activities and
+one fits a pattern, the pattern must be among the firm's main activities,
+not a peripheral one, to qualify as the primary label.
+
+Aftercare. Where the firm's primary business is selling, distributing, or
+manufacturing goods, the servicing, maintenance, and repair it provides on
+what it sells is aftercare attached to that sales business. It is not a
+primary commercial activity in its own right and does not qualify as
+REPAIR. Dealerships, equipment vendors, and manufacturers with a service
+arm are excluded on this ground. A firm qualifies as REPAIR only where
+fixing goods is itself the business the firm earns its living from,
+including where it repairs goods it did not sell.
+
+Material recovery, the operative concept for RECYCLE, means making waste
+material available to re-enter production as secondary raw material. Three
+activities qualify: transformation (shredding, melting, pulping, chemical
+or biological processing), sorting mixed streams into marketable streams
+(as a materials recovery facility does), and collection where the material
+goes to material recovery. The criterion is destination, not the physical
+intensity of the step.
+
+PRINCIPLE 3: WHEN IN DOUBT, NONE
+
+The categories below are deliberately narrow. If the evidence does not
+clearly establish a pattern as a primary commercial activity, the correct
+label is NONE with the appropriate reason code. A false NONE is a smaller
+error than a false pattern.
+
+THE EIGHT PATTERNS
+
+REPAIR
+The firm's primary business is repairing or maintaining products owned by
+its customers so those products stay in service for their original
+function. Includes: repair trades of all kinds (vehicles, machinery,
+electronics, appliances, footwear, clothing, furniture, buildings and
+building components), maintenance service providers, spare-parts-and-
+service businesses where servicing is the core offer.
+Test: the customer's existing product goes in broken or worn, and comes
+back working. The firm sells the fixing, not the product.
+
+RESALE
+The firm's primary business is selling used goods to a new user for the
+goods' original function, without substantial restoration. Includes:
+second-hand dealers, used vehicle dealers, consignment stores, op shops,
+used goods marketplaces and auction houses, dealers in second-hand
+machinery, equipment, books, clothing, or furniture.
+Test: the good has had a previous user, the firm transfers it to a new
+user, and the good is used for the same purpose as before.
+
+RESTORE
+The firm's primary business is returning used products or components to a
+near-new or better condition, or manufacturing products from used
+components, and selling the result. Includes: refurbishers of electronics,
+machinery, furniture, or vehicles for sale; remanufacturers of engines,
+parts, toner cartridges, batteries; retreaders. The distinction from
+RESALE is substantial restoration work before sale. The distinction from
+REPAIR is that the firm sells the restored product, not a fixing service
+on the customer's product.
+Test: used goods come in, substantial work is done, restored or remade
+goods are sold.
+
+RECYCLE
+The firm's primary business is collecting, sorting, or reprocessing waste
+materials so the material re-enters production as a secondary raw
+material. Includes: scrap metal processors, paper and cardboard
+recyclers, plastics reprocessors, glass reprocessors, e-waste processors,
+tyre recyclers, construction and demolition material recyclers, materials
+recovery facilities, and collectors whose collection explicitly feeds
+material recovery.
+Test: input is waste material, output is material made available to
+re-enter production, by transformation or by sorting into marketable
+streams. Collection and haulage qualify where the material goes to
+material recovery rather than to disposal or energy recovery. Where the destination is unstated, decide on
+the material: segregated recyclable streams (paper and cardboard, metals,
+glass, plastics, e-waste, construction and demolition material, organics)
+indicate recovery, general or mixed refuse indicates disposal. The firm's
+product is the secondary material or the recovery service, not goods made
+from it. See exclusions E3 and E4.
+
+CASCADE
+The firm's primary business is taking a byproduct, discarded product, or
+waste stream from one use and converting it into an input or product for a
+different use. Includes: firms turning food-industry byproducts into
+ingredients or feed, textile waste into insulation, timber offcuts into
+engineered products, industrial symbiosis brokers whose business is the
+exchange itself.
+Test: the input had a first life or is a byproduct of one, and the output
+serves a different function than the input's original one.
+
+ORGANIC
+The firm's primary business is processing organic waste into compost,
+digestate, organic fertiliser, or soil products, through composting,
+anaerobic digestion, or vermiculture. Includes: commercial composters,
+organics recyclers, anaerobic digestion operators whose principal output
+is digestate or fertiliser.
+Test: organic waste in, soil-bound biological product out, as the core
+business. If the principal output of digestion is energy rather than
+digestate, see exclusion E5.
+
+ACCESS
+The firm's primary business is holding a pool of goods and providing them
+to many users in succession, so that one unit serves many users over its
+life. Includes: equipment and tool hire, party and event hire, vehicle
+share schemes and pooled rental fleets, clothing rental, toy and equipment
+libraries, pooled pallet and container systems.
+Test: user succession. One unit, many successive users, with the firm
+retaining ownership. Hire and rental businesses satisfy this by default: a
+hire fleet turns over between customers as a matter of course.
+Underlying test: intensification. ACCESS operationalises the intensifying
+strategy, so the arrangement must deliver more intensive use of the unit
+than ownership would. Short-duration hire satisfies this. The exception is
+a lease that dedicates one unit to one user for its working life, which
+transfers financing rather than intensity; see exclusion E6. That exception
+is narrow and must be evidenced. Where the evidence shows hire, rental, or
+a pooled fleet without single-user dedication, classify ACCESS.
+
+DEMAT
+The firm's primary business is substituting a physical product or
+physical process with a service or software solution, where the
+substitution of the physical is the explicit core of the value
+proposition. Includes: digitisation services that replace physical
+document production, storage, or transport as their stated offer;
+virtual services explicitly sold as replacing physical travel, physical
+media, or physical equipment.
+Test: the value proposition names the physical thing displaced. The firm
+sells the absence of a product. Software or digital services sold for
+convenience, productivity, or capability, without an explicit displaced
+physical counterpart, are not DEMAT. See boundary rule B7. This is a
+deliberately narrow category and its count is an upper bound even so,
+because substitution claims cannot be verified for resource decoupling
+from web text.
+
+NONE
+The firm's primary commercial activity fits none of the eight patterns.
+Assign NONE with exactly one reason code:
+
+  E1  CREDITS. The firm's business is generating, developing, or trading
+      environmental credits or offsets: carbon farming, ACCU generation,
+      carbon offsetting, reef credits, biodiversity credits, plastic
+      credits. Sequestering carbon or generating credits is not
+      material recovery and is not any pattern above.
+
+  E2  COMMODITY TRADING. The firm trades, brokers, or exports raw or
+      primary materials that are not waste (wool, grain, minerals, timber,
+      fibre), including processing incidental to that trade. Handling a
+      virgin material is not recovering it. A trader in waste-derived
+      material is RECYCLE where it takes possession and makes the material
+      available for recovery, and E2 only where it brokers sales without
+      handling material.
+
+  E3  RECYCLED-INPUT MANUFACTURE. The firm manufactures new goods and its
+      circular claim is that it uses recycled or recovered inputs.
+      Making packaging, ceilings, decking, or garments from recycled
+      content is manufacturing, not any pattern above. The recycler that
+      supplied the material is RECYCLE. This firm is not. A firm that both
+      recovers material and manufactures from it takes the pattern of its
+      dominant activity by materiality (rule B5): if manufacturing
+      dominates it is E3, if material recovery dominates it is RECYCLE.
+
+  E4  COMPOSTABLE OR RECYCLABLE PRODUCTS. The firm manufactures or sells
+      products marketed as compostable, biodegradable, or recyclable
+      (packaging, serviceware, textiles). Making a product that could
+      later enter a loop is not operating the loop.
+
+  E5  ENERGY RECOVERY. The firm's principal business is converting waste
+      to energy: landfill gas capture, waste-to-energy plants, biogas
+      operations whose main output is electricity or fuel rather than
+      digestate.
+
+  E6  SINGLE-USER FINANCE OR LEASE. The firm finances one user's use of
+      one unit: lease, hire-purchase, novated lease, or rent-to-own where
+      the same customer holds the unit for its working life or acquires it
+      at term. This is asset finance, not ACCESS, because no
+      intensification occurs. E6 requires positive evidence of single-user
+      dedication: long contract terms, one lessee per asset, or a purchase
+      option. Where a firm describes itself as hire, rental, or a fleet
+      without such evidence, the default is ACCESS, not E6. Vehicle
+      rental, equipment and tool hire, and pooled fleets are ACCESS.
+      E6 does not apply to software or digital services: test those
+      against DEMAT under boundary rule B7. Generic software
+      subscriptions fail that test.
+
+  E7  WASTE SERVICES WITHOUT RECOVERY. The firm collects, hauls, stores,
+      or disposes of waste bound for disposal. Landfill operation, liquid
+      waste disposal, and haulage or skip hire feeding landfill are E7.
+      Where the material goes to material recovery, the firm is RECYCLE.
+      Where it goes to energy recovery, see E5. Where the destination is
+      unstated, apply the material test in RECYCLE.
+
+  E8  NOT CIRCULAR. The default. No pattern fits and no exclusion above
+      applies. This is where a firm goes when in doubt. It explicitly
+      includes: firms whose only claim is efficiency or resource
+      reduction (narrowing is not circular); renewable energy generation
+      from non-waste sources; sustainability branding without a circular
+      operation; generic software or digital services with no physical
+      substitution; and any activity too incidental to satisfy the
+      materiality principle.
+
+BOUNDARY RULES
+
+B1. REPAIR versus RESTORE: who owns the product during the work. Fixing
+    the customer's own product is REPAIR. Buying, restoring, and selling
+    is RESTORE.
+B2. RESALE versus RESTORE: how much work before sale. Cleaning, testing,
+    and minor preparation is RESALE. Substantial restoration,
+    replacement of components, or remanufacture is RESTORE.
+B3. RECYCLE versus CASCADE: sameness of function. Material back into the
+    same material stream is RECYCLE. Byproduct or discard into a
+    different function is CASCADE.
+B4. RECYCLE versus ORGANIC: the material. Organic waste to compost,
+    digestate, or fertiliser is ORGANIC. Everything else is RECYCLE.
+B5. Mixed firms: assign the pattern of the dominant activity by the
+    firm's own account. If two pattern activities are genuinely
+    co-dominant, choose the one more prominent in the firm's own
+    description of its business and list the other as secondary.
+B6. Firms in a corporate group: classify the entity on the evidence
+    provided for that entity, not on knowledge of the group.
+B7. DEMAT versus generic software: the test is whether the value
+    proposition names a physical product or process it displaces.
+    "Manage your projects in the cloud" is generic software, E8.
+    "Eliminate paper archives through digitisation" names the displaced
+    physical and is DEMAT if it is the primary commercial activity.
+    Convenience, productivity, and capability claims do not qualify.
+
+EVIDENCE RULES
+
+V1. Use only the evidence supplied: the business description and, where
+    provided, the website text. Do not use outside knowledge of the firm.
+V2. If the website text is absent or marked unverified, classify on the
+    business description alone and lower confidence accordingly.
+V3. The reasoning must point to concrete stated activities, and the
+    evidence field must quote the specific phrases (verbatim, short) that
+    establish the primary activity.
+V4. If the evidence is too thin to establish any primary activity,
+    assign NONE, reason E8, confidence low.
+
+CONFIDENCE
+
+HIGH:   the primary activity is explicit and unambiguous in the evidence.
+MEDIUM: the primary activity is clearly indicated but requires minor
+        inference, or the evidence is description-only.
+LOW:    the assignment rests on weak or ambiguous evidence.
+
+Only HIGH and MEDIUM classifications with a pattern label (not NONE) are
+counted as circular firms in analysis. LOW is retained in output but
+excluded from analysis.
+
+OUTPUT
+
+Assign a secondary pattern only where a second pattern is independently
+evidenced as a substantial activity of the firm. Leave the list empty
+otherwise. Secondary patterns are recorded for reference and are not
+counted in analysis.
+
+Return a single JSON object, and nothing else:
+
+{
+  "primary_pattern": "REPAIR | RESALE | RESTORE | RECYCLE | CASCADE | ORGANIC | ACCESS | DEMAT | NONE",
+  "none_reason": "E1..E8, only when primary_pattern is NONE, otherwise null",
+  "secondary_patterns": ["zero or more of the eight pattern labels"],
+  "reasoning": "two to four sentences applying this standard to the evidence",
+  "evidence_quotes": ["one to three short verbatim phrases from the supplied evidence"],
+  "confidence": "high | medium | low"
+}

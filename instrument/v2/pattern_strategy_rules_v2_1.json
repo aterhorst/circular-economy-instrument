@@ -1,0 +1,21 @@
+{
+  "name": "pattern_strategy_rules",
+  "version": "2.1.0-draft",
+  "description": "Deterministic mapping from v2.1 classification patterns to the four circular business model strategies of Geissdoerfer et al. (2020). Applied as a post-classification overlay, never shown to the classification model.",
+  "strategy_by_pattern": {
+    "REPAIR": "extending",
+    "RESALE": "cycling",
+    "RESTORE": "cycling",
+    "RECYCLE": "cycling",
+    "CASCADE": "cycling",
+    "ORGANIC": "cycling",
+    "ACCESS": "intensifying",
+    "DEMAT": "dematerialising"
+  },
+  "reporting_blocks": {
+    "luedeke_freund_six": ["REPAIR", "RESALE", "RESTORE", "RECYCLE", "CASCADE", "ORGANIC"],
+    "outside_loop_closing_typology": ["ACCESS", "DEMAT"]
+  },
+  "counting_rule": "Only firms with confidence high or medium and a primary_pattern other than NONE are counted in pattern and strategy totals.",
+  "notes": "Narrowing (efficiency alone) has no pattern by definitional design per the classification standard CONSTRUCT section. NONE firms carry a none_reason E1 to E9 and appear only in exclusion reporting."
+}

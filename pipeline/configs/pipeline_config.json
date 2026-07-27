@@ -1,0 +1,37 @@
+{
+  "_version": "3.0.0",
+  "_note": "All tunable parameters for the CE pipeline. Every output is stamped with the SHA-256 of this file. Do not edit without bumping _version.",
+
+  "model": {
+    "primary":   "gpt-4.1-mini",
+    "secondary":  null,
+    "api_version": "2024-12-01-preview",
+    "temperature": 0.1
+  },
+
+  "pipeline": {
+    "max_text_chars":           8000,
+    "prefilter_desc_chars":     3000,
+    "classify_desc_chars":      3000,
+    "classify_scrape_chars":    6000,
+    "scrape_delay_s":           1.5,
+    "request_timeout_s":        15,
+    "playwright_timeout_ms":    20000,
+    "playwright_settle_ms":     1500
+  },
+
+  "selection": {
+    "prefilter_confidence_gate": ["high", "medium"]
+  },
+
+  "scraping": {
+    "max_subpages":              3,
+    "min_chars_trafilatura":     200,
+    "relevant_link_keywords": [
+      "about", "our-story", "who-we-are",
+      "product", "service", "solution",
+      "what-we-do", "how-it-works", "our-work", "our-impact",
+      "circular", "recycl", "refurb", "sustainab", "environment"
+    ]
+  }
+}

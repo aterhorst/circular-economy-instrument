@@ -1,0 +1,17 @@
+{
+  "frozen_utc": "2026-07-23T09:45:00+10:00",
+  "instrument_version": "2.1.4",
+  "model": "gpt-4.1-batch",
+  "git_commit": "7f5e1d1ad75721533d61bdb40ad2863a0a9c65ec",
+  "files": {
+    "classification_standard_v2_1_4_draft.txt": "4a43db4e2a3cd5fad8adb882ae8a804af08bdbb55c494e8bc8d2122ae08e5dc9",
+    "classify_prompt_v2_1_4_draft.txt": "29156519c14805bd754a7e3876d97691c1bd790ca1f293b2634def494726c3eb",
+    "schema_v2_1.py": "4958dc110c4a4fcdc525d442b6b6945393ffc79858121649683ca4e45999075e",
+    "pattern_strategy_rules_v2_1.json": "d565e32717b8f2eef47005c7baec20993ff8cd1d9de77e7fb70efddbfe015527"
+  },
+  "evidence_file": {
+    "path": "output/step2_scraped.json",
+    "sha256": "b264da36ca0240e21eb4c046941de6eff17064b2a39557bd438124ea4013f104"
+  },
+  "notes": "classification_standard_v2_1_4_draft.txt and classify_prompt_v2_1_4_draft.txt hashes verified against the values Andrew supplied in the task brief -- exact match, byte for byte. schema_v2_1.py and pattern_strategy_rules_v2_1.json hashes are unchanged from FREEZE_v2.1.3.json, confirming neither file was touched during the v2.1.4 install (hard constraint: schema_v2_1.py must not change). evidence_file pins output/step2_scraped.json, the same step2 scrape output used for the v2.1.3 run, as the exact input this freeze's classification run is run against -- so the frozen artefact is the complete specification (instrument + input) of what produced the v2.1.4 numbers, not just the instrument alone."
+}

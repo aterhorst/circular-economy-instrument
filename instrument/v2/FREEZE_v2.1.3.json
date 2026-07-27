@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-07-23T09:35:00+10:00",
+  "instrument_version": "2.1.3",
+  "model": "gpt-4.1",
+  "git_commit": "af9b4abd8b43864e89972216a67dcdbc5fecd8f1",
+  "files": {
+    "classification_standard_v2_1_3_draft.txt": "2f7f22518b3f876873f53fecc72f1d4cafa2aad804c32325d85e99543b077fcc",
+    "classify_prompt_v2_1_draft.txt": "f706048a43f6849ceaeec5ae06e561c58283d00c4d1fa515772f98be90a62b15",
+    "schema_v2_1.py": "4958dc110c4a4fcdc525d442b6b6945393ffc79858121649683ca4e45999075e",
+    "pattern_strategy_rules_v2_1.json": "d565e32717b8f2eef47005c7baec20993ff8cd1d9de77e7fb70efddbfe015527"
+  },
+  "notes": "schema_v2_1.py hash (4958dc11...) differs from an earlier value quoted for this file (bc72c469...); verified via `git diff instrument-v2.1.2 -- instrument/v2/schema_v2_1.py` that the only change since the v2.1.2 tag is a one-line docstring fix (the 'Companion instrument files' comment, updated from referencing classification_standard_v2_1_1_draft.txt to classification_standard_v2_1_3_draft.txt), with zero changes to executable code. Confirmed by test suite (13/13 passing, unchanged) at the time of that edit. Freezing on 4958dc11... as the verified current state, per explicit user confirmation."
+}

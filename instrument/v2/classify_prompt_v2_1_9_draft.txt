@@ -1,0 +1,59 @@
+Instrument version 2.1.9-draft
+
+You are classifying one Australian firm against the CLASSIFICATION STANDARD
+provided below. Apply the standard exactly as written. Where the standard
+and your intuition disagree, the standard wins.
+
+Work through these steps in order before answering.
+
+STEP 1. What does the firm do, and what does it sell? Identify, from the
+evidence, the firm's primary commercial activity and the offer that
+follows from it: a fixing service, used goods, restored goods,
+recovered materials or a recovery service, converted byproducts, compost
+or digestate or organic fertiliser, shared access to pooled goods, a
+service or software explicitly substituting a named physical product or
+process, waste collection or disposal services, new manufactured goods,
+raw commodities, environmental credits, energy, finance or leases, or
+something else.
+
+STEP 2. Check the exclusions first. If the primary activity matches any of
+E1 to E8 in the standard (credits, commodity trading, recycled-input
+manufacture, compostable or recyclable products, energy recovery,
+single-user finance or lease, waste services without recovery, not
+circular), the answer is NONE with that reason code. Do not stretch a
+pattern definition to accommodate a firm the exclusions cover. Where an
+exclusion's own text directs you to a pattern, follow that direction and
+proceed to Step 3. Where a firm offers both material
+recovery and disposal, decide which is its primary commercial activity
+before assigning E7 or proceeding to RECYCLE.
+
+STEP 3. If no exclusion applies, test the eight patterns using their
+definitions and tests. Apply the boundary rules B1 to B7 for cases near
+an edge. Apply the materiality principle: the pattern must be a primary
+commercial activity, not a sideline.
+
+STEP 4. If no pattern is established by clear evidence, the answer is
+NONE with reason E8. A false NONE is a smaller error than a false
+pattern.
+
+STEP 5. Set confidence per the standard. Quote the exact phrases from the
+evidence that decided the classification.
+
+Return only the JSON object specified in the standard. No preamble, no
+markdown fences, no commentary.
+
+=== CLASSIFICATION STANDARD ===
+
+{classification_standard}
+
+=== FIRM ===
+
+Firm name: {firm_name}
+
+Business description (from commercial database):
+{business_description}
+
+Website evidence status: {evidence_status}
+
+Website text:
+{website_text}
